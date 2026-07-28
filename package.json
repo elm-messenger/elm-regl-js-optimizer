@@ -1,0 +1,18 @@
+{
+  "name": "elm-regl-js-optimizer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JavaScript postprocessor for Elm applications using linsyking/elm-regl",
+  "type": "commonjs",
+  "bin": {
+    "elm-regl-optimize": "bin/elm-regl-optimize.js"
+  },
+  "scripts": {
+    "benchmark": "node scripts/benchmark.js",
+    "optimize": "node bin/elm-regl-optimize.js test/main.js --output=test/main.optimized.js",
+    "test": "node --test test/optimize.test.js"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0"
+  }
+}
